@@ -1,0 +1,277 @@
+/* ==== ĐẸP HƠN CHO TRANG LOGIN ==== */
+
+body {
+    background-color: #fdfdfd;
+    font-family: 'Poppins', sans-serif;
+}
+
+.card {
+    border-radius: 14px;
+    border: 100px solid #000000;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+    background-color: #fff;
+}
+.card-header {
+    border-bottom: 3px solid #d32f2f;
+}
+.card-header h1 {
+    text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+.card-header.bg-primary {
+    background-color: #fffaf9 !important; /* trắng ngà nhẹ */
+    border-bottom: 3px solid #d32f2f;
+}
+.card-header.bg-primary {
+    background-color: #ffffff !important;
+    text-align: center;
+    padding: 20px;
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
+    border-bottom: 3px solid #d32f2f;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+}
+
+.card-header h1 {
+    color: #030303;
+    font-size: 24px;
+    font-weight: 700;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+
+.mt-3.text-center a {
+    color: #d32f2f;
+}
+/* FORM */
+.card-body {
+    padding: 32px;
+}
+
+.form-label {
+    font-weight: 600;
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.form-control {
+    padding: 10px 14px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    transition: 0.3s;
+    margin-bottom: 18px;
+}
+
+.form-control:focus {
+    border-color: #d32f2f;
+    box-shadow: 0 0 6px rgba(211, 47, 47, 0.3);
+    outline: none;
+}
+
+/* BUTTON */
+.btn.btn-primary {
+    background-color: #d32f2f;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    font-weight: 600;
+    font-size: 15px;
+    text-transform: uppercase;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn.btn-primary:hover {
+    background-color: #b71c1c;
+}
+
+/* CHUYỂN ĐĂNG KÝ */
+.auth-switch a {
+    color: #d32f2f;             /* Màu đỏ chính */
+    font-weight: 600;           /* Đậm hơn để nổi bật */
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.auth-switch a:hover {
+    color: #b71c1c;
+    text-decoration: underline;
+}
+
+/* Gói card nhỏ hơn và căn giữa */
+.col-md-8 {
+    max-width: 450px;
+    margin: auto;
+}
+
+/* Card thu gọn */
+.card {
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    border: none;
+}
+
+/* Header */
+.card-header.bg-primary {
+    background-color: #ffffff !important;
+    color: #333;
+    text-align: center;
+    padding: 14px;
+    font-size: 18px;
+    font-weight: bold;
+    border-bottom: 2px solid #E64A19;
+}
+
+/* Body padding nhẹ hơn */
+.card-body {
+    padding: 24px 20px;
+}
+
+/* Input gọn */
+.form-control {
+    padding: 10px 12px;
+    font-size: 14px;
+}
+
+/* Nút đăng nhập */
+.btn.btn-primary {
+    background-color: #E64A19;
+    border: none;
+    padding: 12px;
+    font-weight: 600;
+    border-radius: 8px;
+    width: 100%;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn.btn-primary:hover {
+    background-color: #E64A19;
+}
+
+.form-control:focus {
+    border-color: #E64A19;
+    box-shadow: 0 0 5px rgba(211, 47, 47, 0.25);
+}
+
+.text-danger {
+    color: #E64A19 !important;
+}
+
+.text-danger:hover {
+    text-decoration: underline;
+}
+
+
+/* Chữ gợi ý chuyển đăng ký */
+.auth-switch {
+    margin-top: 16px;
+    font-size: 13.5px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 576px) {
+    .card {
+        margin: 0 15px;
+    }
+
+    .card-header h1 {
+        font-size: 18px;
+    }
+}
+/* Đăng ký */
+/* ==== Giao diện đẹp cho form đăng ký ==== */
+.card {
+    border: 1.5px solid #E64A19; /* Viền đỏ nhạt */
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(244, 67, 54, 0.1); /* đổ bóng đỏ */
+    transition: 0.3s;
+    background-color: #fff;
+}
+
+.card-header.bg-primary {
+    background-color: #ffffff !important;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 3px solid #E64A19;
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
+}
+
+.card-header h1 {
+    color: #E64A19;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Phần mô tả */
+.card-body p.text-center {
+    font-size: 14px;
+    color: #888;
+    margin-top: -10px;
+    margin-bottom: 20px;
+}
+
+/* Input */
+.form-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #222;
+    margin-bottom: 6px;
+}
+
+.form-control {
+    padding: 10px 14px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1px solid #ad4d4d;
+    transition: 0.3s;
+}
+
+.form-control:focus {
+    border-color: #d32f2f;
+    box-shadow: 0 0 5px rgba(211, 47, 47, 0.25);
+}
+
+/* Nút đăng ký */
+.btn.btn-primary {
+    background-color: #E64A19;
+    border: none;
+    padding: 12px;
+    font-weight: 600;
+    border-radius: 8px;
+    width: 100%;
+    text-transform: uppercase;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.btn.btn-primary:hover {
+    background-color: #E64A19;
+}
+
+/* Link chuyển trang */
+.mt-3.text-center {
+    margin-top: 20px !important;
+    font-size: 14px;
+}
+
+.mt-3.text-center a {
+    color: #E64A19;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.mt-3.text-center a:hover {
+    text-decoration: underline;
+}
+.card.shadow.rounded-4:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 40px rgba(211, 47, 47, 0.25);
+    border-color: #E64A19;
+    transition: all 0.3s ease;
+}
